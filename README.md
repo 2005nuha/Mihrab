@@ -1,6 +1,34 @@
-# MIHRAB | محراب
+<p align="center">
+  <img src="app/src/main/res/drawable-nodpi/mihrab_logo.png" width="116" alt="MIHRAB app logo">
+</p>
+
+<h1 align="center">MIHRAB | محراب</h1>
+
+<p align="center" dir="rtl" lang="ar"><strong>أذكارك اليومية بتجربة ذكية</strong></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-123E35?style=flat-square&amp;logo=android&amp;logoColor=F7F3EA" alt="Android">
+  <img src="https://img.shields.io/badge/Kotlin-F7F3EA?style=flat-square&amp;logo=kotlin&amp;logoColor=123E35" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-B49A65?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=19232C" alt="Jetpack Compose">
+</p>
+
+<p align="center">
+  <a href="#screenshots">Screenshots</a> · <a href="#sensor-behavior">Sensor behavior</a> · <a href="#build-and-install">Build and install</a> · <a href="#known-limitations">Known limitations</a>
+</p>
 
 MIHRAB is an Arabic Android app for reading and listening to Morning and Evening Athkar and finding the Qibla from Gaza City. It uses the phone’s light and motion sensors to open the relevant Athkar screen and its proximity sensor to pause recitation.
+
+## Screenshots
+
+Original captures from the Android app show the emerald, ivory, and antique gold interface.
+
+| Splash | Home | Qibla |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/splash.jpeg" width="192" alt="MIHRAB splash screen with the app logo"> | <img src="docs/screenshots/home.jpeg" width="192" alt="Home with shortcuts for Qibla and Athkar and live sensor readings"> | <img src="docs/screenshots/qibla.jpeg" width="192" alt="Qibla compass showing the phone heading and the fixed Gaza City reference bearing"> |
+
+| Morning Athkar | Evening Athkar | Reading Athkar | Settings |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/morning-athkar.jpeg" width="168" alt="Morning Athkar with sunrise artwork and playback controls"> | <img src="docs/screenshots/evening-athkar.jpeg" width="168" alt="Evening Athkar with moonlit artwork and playback controls"> | <img src="docs/screenshots/athkar-reading.jpeg" width="168" alt="Arabic Athkar with repetition counts and source references"> | <img src="docs/screenshots/settings.jpeg" width="168" alt="Settings for sensor shortcuts, proximity pause, and light-based reminders"> |
 
 ## Features
 
@@ -82,10 +110,6 @@ The full experience requires an ambient light sensor, gyroscope, proximity senso
 - The Qibla bearing uses **Gaza City** as its fixed reference. The app does not detect the device’s location, so the displayed bearing is specific to that reference.
 - Compass alignment depends on device calibration and the local magnetic environment. Missing sensors, low accuracy, or an almost vertical phone can prevent a reliable heading.
 - Sensor shortcuts depend on the hardware and on the app being active. Light reminders follow ambient conditions, which vary with indoor lighting and sensor placement.
-
-## Screenshots
-
-Application captures will be added to [docs/screenshots/](docs/screenshots/).
 
 ## Demo video
 
